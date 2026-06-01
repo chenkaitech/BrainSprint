@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrainSprint · Focus & Memory Trainer</title>
+<meta name="description" content="BrainSprint · Daily brain training for focus, reaction speed, inhibition control, and working memory. 舒尔特方格、Stroop 色词干扰、Go/No-Go 反应抑制与 N-Back 工作记忆训练。">
+<link rel="icon" href="favicon.ico">
+<style>
+:root{
+  --bg:#F7FAF8; --surface:#FFFFFF; --text:#18201B; --text2:#6F7C70; --green:#007A2F;
+  --soft:#EAF4ED; --blue:#0B75BD; --gold:#D39A00; --red:#D82C2C; --shadow:rgba(0,70,25,.10);
+}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--text);
+font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, Noto Sans, "PingFang SC", "Hiragino Sans GB", "Microsoft Yahei", sans-serif;}
+a{color:var(--green);text-decoration:none}.container{max-width:1100px;margin:0 auto;padding:40px 24px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:800}
+.brand img.icon{width:44px;height:44px;border-radius:12px}.lang-switch{display:flex;gap:8px;background:var(--soft);border-radius:12px;padding:6px}
+.lang-switch button{all:unset;cursor:pointer;padding:6px 14px;border-radius:10px;color:var(--text2);font-weight:700}.lang-switch button.active{background:var(--green);color:white}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;margin-top:44px}.hero h1{font-size:46px;line-height:1.08;margin:0 0 16px;letter-spacing:-.5px}
+.hero p.lead{color:var(--text2);font-size:19px;line-height:1.65;margin:0 0 24px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:white;font-weight:800;padding:14px 22px;border-radius:16px;box-shadow:0 12px 28px rgba(0,122,47,.22)}
+.button.ghost{background:transparent;color:var(--green);border:1px solid rgba(0,122,47,.22);box-shadow:none}.card{background:var(--surface);border-radius:24px;padding:24px;box-shadow:0 14px 40px var(--shadow);border:1px solid rgba(0,122,47,.06)}
+.hero-shot{width:100%;border-radius:30px;box-shadow:0 20px 60px var(--shadow);background:white;aspect-ratio:9/19.5;object-fit:cover;object-position:top}.section{margin-top:76px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.tag{display:inline-block;padding:6px 10px;border-radius:9px;font-size:13px;font-weight:800}.text2{color:var(--text2);line-height:1.7}.feature-title{margin:12px 0 8px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.gallery img{width:100%;border-radius:22px;box-shadow:0 12px 34px var(--shadow);background:white;aspect-ratio:9/19.5;object-fit:cover;object-position:top}.footer{margin-top:80px;color:var(--text2);font-size:14px;border-top:1px solid rgba(0,122,47,.12);padding:32px 0}.colorbar{height:10px;border-radius:999px;background:linear-gradient(90deg,var(--green),var(--blue),var(--gold),var(--red));}.nav-links{display:flex;gap:18px;align-items:center}.nav-links a{color:var(--text2);font-weight:700}.nav-links a:hover{color:var(--green)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.kpi{background:var(--surface);border-radius:18px;padding:16px;box-shadow:0 10px 28px var(--shadow)}.kpi strong{font-size:24px;color:var(--green)}
+@media (max-width:960px){.hero{grid-template-columns:1fr}.hero h1{font-size:38px}.grid-2{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav>
+    <div class="brand">
+      <img class="icon" src="app_icon.png" alt="BrainSprint icon">
+      <span>BrainSprint · 脑力冲刺</span>
+    </div>
+    <div class="nav-links"><a href="#privacy" data-en="Privacy" data-zh="隐私"></a><a href="#support" data-en="Support" data-zh="支持"></a></div>
+    <div class="lang-switch"><button id="btn-en" class="active">English</button><button id="btn-zh">中文</button></div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1 data-en="Daily focus, reaction, and memory training" data-zh="每日专注力、反应力与记忆训练"></h1>
+      <p class="lead" data-en="BrainSprint combines Schulte Grid, Stroop Challenge, Go/No-Go, and N-Back into short, focused exercises you can complete in minutes."
+         data-zh="BrainSprint 将舒尔特方格、Stroop 色词干扰、Go/No-Go 反应抑制和 N-Back 工作记忆训练整合为几分钟即可完成的轻量训练。"></p>
+      <div class="cta">
+        <a href="#" class="button" data-en="Download on the App Store" data-zh="App Store 下载"></a>
+        <a href="#features" class="button ghost" data-en="Explore features" data-zh="查看功能"></a>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><strong>4</strong><br><span data-en="Training modes" data-zh="训练模式"></span></div>
+        <div class="kpi"><strong>7</strong><br><span data-en="Day trend" data-zh="7 日趋势"></span></div>
+        <div class="kpi"><strong>1–10</strong><br><span data-en="Daily goal" data-zh="每日目标"></span></div>
+      </div>
+      <div style="margin-top:22px" class="colorbar" aria-hidden="true"></div>
+    </div>
+    <div><img class="hero-shot" src="en_1.png" data-en-src="en_1.png" data-zh-src="zh_1.png" alt="BrainSprint home screenshot"></div>
+  </section>
+
+  <section id="features" class="section">
+    <h2 data-en="Core features" data-zh="核心功能"></h2>
+    <div class="grid-3" style="margin-top:24px">
+      <div class="card"><div class="tag" style="background:rgba(0,122,47,.12);color:var(--green)">Schulte</div><h3 class="feature-title" data-en="Schulte Grid" data-zh="舒尔特方格"></h3><p class="text2" data-en="Train visual search with 3×3 to 6×6 grids, color mix, size changes, rotation, transparency, font mix, reverse order, odd/even rules, and dynamic variants."
+      data-zh="支持 3×3 到 6×6 网格，包含混色、大小变化、旋转、透明度、字体混合、倒序、奇偶优先与动态变化等训练。"></p></div>
+      <div class="card"><div class="tag" style="background:rgba(11,117,189,.12);color:var(--blue)">Stroop</div><h3 class="feature-title" data-en="Stroop Challenge" data-zh="Stroop 色词干扰"></h3><p class="text2" data-en="Practice inhibition and cognitive flexibility with color words, shapes, directions, sizes, 2/4 choices, combo mode, and rule switching."
+      data-zh="通过色词、形状、方向、大小、2/4 选、连击模式与规则切换训练抗干扰能力和认知灵活性。"></p></div>
+      <div class="card"><div class="tag" style="background:rgba(211,154,0,.14);color:var(--gold)">Go/No-Go</div><h3 class="feature-title" data-en="Reaction Inhibition" data-zh="Go/No-Go 反应抑制"></h3><p class="text2" data-en="Strengthen self-control with colors, emojis, letters, fruits, single tap, double tap, reverse rules, and consecutive stimulus challenges."
+      data-zh="使用颜色、Emoji、字母、水果刺激，结合单击、双击、反向规则和连续刺激挑战，训练冲动控制。"></p></div>
+      <div class="card"><div class="tag" style="background:rgba(0,122,47,.12);color:var(--green)">N-Back</div><h3 class="feature-title" data-en="Working Memory" data-zh="N-Back 工作记忆"></h3><p class="text2" data-en="Sharpen short-term memory with letters, numbers, colors, positions, and shapes across 1-back, 2-back, and 3-back sessions."
+      data-zh="支持字母、数字、颜色、位置与形状内容，包含 1 级、2 级、3 级回溯训练，提升短期记忆。"></p></div>
+      <div class="card"><div class="tag" style="background:rgba(11,117,189,.12);color:var(--blue)">Stats</div><h3 class="feature-title" data-en="Detailed Statistics" data-zh="详细统计"></h3><p class="text2" data-en="View 7-day focus score trends, weekly training time, average reaction time, daily reports, and recent training history."
+      data-zh="查看 7 日专注力评分趋势、本周训练时长、平均反应时间、今日报告与最近训练记录。"></p></div>
+      <div class="card"><div class="tag" style="background:rgba(0,122,47,.12);color:var(--green)">Personal</div><h3 class="feature-title" data-en="Personalized Settings" data-zh="个性化设置"></h3><p class="text2" data-en="Edit nickname, set daily goals from 1 to 10, configure reminders, haptic feedback, sound effects, and clear data when needed."
+      data-zh="支持修改昵称、设置 1–10 次每日目标、配置每日提醒、触觉反馈、音效反馈与清除训练数据。"></p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 data-en="Screenshots" data-zh="界面预览"></h2>
+    <p class="lead" data-en="A clean training experience designed for quick daily practice." data-zh="为每日快速训练打造的简洁体验。"></p>
+    <div class="gallery" style="margin-top:16px">
+      <img src="en_1.png" data-en-src="en_1.png" data-zh-src="zh_1.png" alt="home screenshot">
+      <img src="en_2.png" data-en-src="en_2.png" data-zh-src="zh_2.png" alt="schulte screenshot">
+      <img src="en_3.png" data-en-src="en_3.png" data-zh-src="zh_3.png" alt="training screenshot">
+      <img src="en_4.png" data-en-src="en_4.png" data-zh-src="zh_4.png" alt="result screenshot">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="grid-2">
+      <div class="card"><h2 id="privacy" data-en="Privacy" data-zh="隐私"></h2><p class="text2" data-en="BrainSprint is designed for focus training while keeping your training data under your control."
+      data-zh="BrainSprint 专注于训练体验，同时让你的训练数据保持可控。"></p><ul style="margin:12px 0 0 18px;color:var(--text2);line-height:1.7">
+        <li data-en="Training records are used to calculate scores, streaks, statistics, and trends." data-zh="训练记录用于计算得分、连续天数、统计数据与趋势。"></li>
+        <li data-en="No account is required for the core training experience." data-zh="核心训练体验无需账号。"></li>
+        <li data-en="You can clear all training data from the Profile page." data-zh="你可以在个人页清除全部训练数据。"></li>
+      </ul></div>
+      <div class="card"><h2 id="support" data-en="Support" data-zh="支持"></h2><p class="text2" data-en="Have questions, bug reports, or product feedback? Contact us by email."
+      data-zh="如果你有问题、Bug 反馈或产品建议，欢迎通过邮件联系。"></p><p><a href="mailto:freesysck@outlook.com">freesysck@outlook.com</a></p></div>
+    </div>
+  </section>
+
+  <footer class="footer"><strong>BrainSprint · 脑力冲刺</strong><br><span data-en="© 2026 CXY Studio. All rights reserved." data-zh="© 2026 CXY Studio。保留所有权利。"></span></footer>
+</div>
+<script>
+function swapLangImages(lang){document.querySelectorAll("img[data-en-src]").forEach(img=>{const src=img.getAttribute(lang==="zh"?"data-zh-src":"data-en-src");if(src)img.setAttribute("src",src);});}
+function setLang(lang){document.querySelectorAll("[data-en]").forEach(el=>{const text=el.getAttribute(lang==="zh"?"data-zh":"data-en");if(text!==null){el.textContent=text;}});swapLangImages(lang);document.getElementById("btn-en").classList.toggle("active",lang==="en");document.getElementById("btn-zh").classList.toggle("active",lang==="zh");localStorage.setItem("brainsprint-lang",lang);document.documentElement.lang=lang==="zh"?"zh-CN":"en";}
+document.getElementById("btn-en").onclick=()=>setLang("en");document.getElementById("btn-zh").onclick=()=>setLang("zh");const saved=localStorage.getItem("brainsprint-lang")||(navigator.language.startsWith("zh")?"zh":"en");setLang(saved);
+</script>
+</body>
+</html>
